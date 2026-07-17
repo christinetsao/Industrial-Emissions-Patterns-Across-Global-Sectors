@@ -2,6 +2,8 @@
 
 Unsupervised ML pipeline for analyzing global industrial emissions. Loads and merges Climate TRACE sector data (Power, Buildings, Fossil Fuel Operations, Manufacturing), engineers trajectory features, and applies K-Means + PCA to cluster 170+ countries by emissions profile. Includes a world choropleth map, emissions trajectory chart, and sector-region heatmap.
 
+Note: the buildings sector uses residential onsite fuel usage as its subsector, which captures direct fuel burning in homes (gas, heating oil etc.) but not electricity consumption. Buildings' indirect emissions appear in the Power sector.
+
 ## Overview
 
 This project uses country-level emissions data from [Climate TRACE](https://climatetrace.org) to detect patterns in industrial emissions across four sectors and 2015–2025. The goal is to identify which countries and sectors are decarbonizing, which are stagnant, and where intervention would have the most impact.
@@ -71,10 +73,10 @@ Open `FinalProject.ipynb` in Jupyter or VS Code and run all cells top to bottom.
 
 ## Key Findings
 
-- Emissions are highly concentrated: a handful of country/sector pairs (China power, USA power, China manufacturing) account for a disproportionate share of global industrial totals
-- All four clusters show declining or stable CO₂e trajectories from 2015–2025 — a broadly positive signal
-- Cluster 3 (Russia and USA fossil fuel operations) carries the highest near-term climate risk due to extreme methane intensity, despite declining CO₂e
-- The buildings sector is a consistently minor emitter across all regions
+- Emissions are highly concentrated: a handful of country/sector pairs (China power, USA power, China manufacturing) account for a disproportionate share of global industrial totals.
+- All four clusters show declining or stable CO₂e trajectories from 2015–2025 — a broadly positive signal.
+- Cluster 3 (Russia and USA fossil fuel operations) carries the highest near-term climate risk due to extreme methane intensity, despite declining CO₂e.
+- The buildings sector is a consistently minor emitter across all regions.
 
 ## Data Source
 
